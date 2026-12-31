@@ -14,7 +14,7 @@
   },
   "parent": "minecraft:adventure/root",
   "criteria": {
-    "neurosama": {
+    "moztrove": {
       "trigger": "minecraft:player_interacted_with_entity",
       "conditions": {
         "item": {
