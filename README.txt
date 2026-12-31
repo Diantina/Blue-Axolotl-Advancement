@@ -13,3 +13,6 @@ https://modrinth.com/datapack/blue-axolotl-advancement
 
 Planet Minecraft:
 https://www.planetminecraft.com/data-pack/blue-axolotl-advancement/
+
+CurseForge:
+https://www.curseforge.com/minecraft/data-packs/blue-axolotl-advancement
