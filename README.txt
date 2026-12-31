@@ -1,4 +1,4 @@
-Blue Axolotl Advancement Version 1.2.8
+Blue Axolotl Advancement Version 1.2.8_1
 Created by Diantina
 
 Thanks for downloading and using my datapack.
