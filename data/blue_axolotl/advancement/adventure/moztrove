@@ -4,12 +4,12 @@
       "id": "minecraft:player_head",
       "components": {
         "minecraft:profile": {
-          "name": "neuro_sama"
+          "name": "Mozhar00"
         }
       }
     },
-    "title": "Vedal, your AI daughter needs help",
-    "description": "Name a blue Axolotl 'neuro_sama'",
+    "title": "MozTrove",
+    "description": "You're will never be an Admin!",
     "frame": "goal"
   },
   "parent": "minecraft:adventure/root",
@@ -20,7 +20,7 @@
         "item": {
           "items": "minecraft:name_tag",
           "components": {
-            "minecraft:custom_name": "neuro_sama"
+            "minecraft:custom_name": "MozTrove"
           }
         },
         "entity": [
